@@ -1,2 +1,53 @@
-# Adding directory or cloud service
+# Adding directory or cloud service and starting FTP server
 
+Press "three dot button" shown like in the picture:
+
+<img width="683" height="587" alt="kuva" src="https://github.com/user-attachments/assets/e196a013-8fa4-48d2-98d0-82de82b0014e" />
+
+***
+
+It opens menu, where you can add storage or start FTP server:
+
+<img width="683" height="587" alt="Screenshot_20260529_215704_Continuum Explorer" src="https://github.com/user-attachments/assets/8d6b8092-bf2d-480b-99e0-3728714e37c9" />
+
+***
+
+You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
+It the opens SAF view, where you navigate to you Google Drive or any other cloud service provider.
+
+***
+
+## Game Saves Manager
+
+You can use Game Saves Manager, well... Manage you save files for supported games!
+Right now it's beta feature and list isn't complited at all...
+
+**Supported games:**
+- Art of Rally
+- Dadish3D
+- Easy Delivery Co.
+- Endling
+- Everlasting Summer
+- Grand Theft Auto: San Andreas
+- KOTOR
+- KOTOR II
+- Monument Valley 3 (EGS)
+- Pocket City 2
+- SENTINEL519
+- Snufkin: Melody of Moominvalley
+- Stardew Valley
+- Subnautica
+- Subnautica Below Zero
+- The Were Cleaner
+- Vector
+- Wreckfest
+
+**Emulators:**
+- PSP (PPSSPP)
+- PS2 (NetherSX2)
+- Dolphin Emulator
+
+For sending save files or just manipulating them you can use Game Saves Manager FTP Server (whew... long name for that)
+Just long touch or right-click on "Game Saves" icon in library and start FTP server:
+
+<img width="683" height="587" alt="kuva" src="https://github.com/user-attachments/assets/ea893343-c4c5-47e4-af18-12756beae46a" />
