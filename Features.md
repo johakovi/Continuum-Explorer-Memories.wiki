@@ -4,13 +4,13 @@ Press "three dot button" shown like in the picture:
 
 <img width="683" height="587" alt="kuva" src="https://github.com/user-attachments/assets/e196a013-8fa4-48d2-98d0-82de82b0014e" />
 
-***
+.
 
 It opens menu, where you can add storage or start FTP server:
 
 <img width="683" height="587" alt="Screenshot_20260529_215704_Continuum Explorer" src="https://github.com/user-attachments/assets/8d6b8092-bf2d-480b-99e0-3728714e37c9" />
 
-***
+.
 
 You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
 It the opens SAF view, where you navigate to you Google Drive or any other cloud service provider.
