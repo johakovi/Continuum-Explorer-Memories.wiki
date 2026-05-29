@@ -9,6 +9,8 @@ Press "three dot button" shown like in the picture:
 It opens menu, where you can add storage or start FTP server:
 
 <img width="683" height="587" alt="Screenshot_20260529_215704_Continuum Explorer" src="https://github.com/user-attachments/assets/8d6b8092-bf2d-480b-99e0-3728714e37c9" />
+.
+FTP server uses in default username "admin" and password "admin. Those can be changed in settings menu under "FTP Server Credentials@
 
 .
 
