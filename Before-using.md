@@ -4,7 +4,7 @@ This file manager uses Shizuku and Termux. They are not necessary to use, but fo
 
 ## Shizuku
 
-Install [shizuku](https://github.com/RikkaApps/Shizuku) from github site and follow app instructions.
+Install [Shizuku](https://github.com/RikkaApps/Shizuku) from github site and follow app instructions.
 
 ## Termux
 
