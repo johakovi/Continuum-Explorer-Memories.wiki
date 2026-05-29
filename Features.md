@@ -55,7 +55,7 @@ Right now it's beta feature and list isn't complited at all...
 - PS2 (NetherSX2)
 - Dolphin Emulator
 
-**Unsupported games**
+**Unsupported games:**
 - Jet Car Stunt 2
 - Dead Cells
 - Machinarium
@@ -66,6 +66,10 @@ Right now it's beta feature and list isn't complited at all...
 - Heroes and Castles 2
 - Shell Racing
 - Hill Climb Racing
+
+**Planned support:**
+- Vita3K
+- MelonDS
 
 For sending save files or just manipulating them you can use Game Saves Manager FTP Server (whew... long name for that)
 Just long touch or right-click on "Game Saves" icon in library and start FTP server:
