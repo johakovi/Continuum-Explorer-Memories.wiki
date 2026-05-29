@@ -51,7 +51,7 @@ Right now it's beta feature and list isn't complited at all...
 - Wreckfest
 
 **Emulators:**
-- PSP (PPSSPP)
+- PSP (PPSSPP) (`primary:PPSSPP` directory supported now. Next release will be added `android/data` and `Documents/Emulator/PSP` Directories to support)
 - PS2 (NetherSX2)
 - Dolphin Emulator
 
