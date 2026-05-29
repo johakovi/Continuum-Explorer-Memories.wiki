@@ -1,6 +1,6 @@
 # Termux and Shizuku
 
-This file manager uses Shizuku and Termux. They are not necessary to use, but for full potential of using this app, I recommend to install and make setup to them.
+This file manager uses Shizuku and Termux. They are not necessary to use, but for full potential of using this app, I recommend to install and setting up them
 
 ## Shizuku
 
