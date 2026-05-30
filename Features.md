@@ -27,7 +27,7 @@ It then opens SAF view, where you navigate to you Google Drive or any other clou
 
 ## Game Saves Manager
 
-You can use Game Saves Manager, well... Manage you save files for supported games!
+You can use Game Saves Manager, well... Manage your save files for supported games!
 Right now it's beta feature and list isn't complited at all...
 
 **Supported games:**
