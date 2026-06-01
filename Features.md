@@ -46,6 +46,7 @@ Right now it's beta feature and list isn't complited at all...
 - Stardew Valley
 - Subnautica
 - Subnautica Below Zero
+- The Sun Origin
 - The Were Cleaner
 - Vector
 - Wreckfest
