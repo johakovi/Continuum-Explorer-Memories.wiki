@@ -12,7 +12,7 @@ I recommend heavely to use from github Termux, because of Google Play policies i
 Official site for Termux, click [here](https://termux.dev/en/)
 
 When you succesfully installed the app, next thing is to get access to external apps to use Termux terminal.
-Default view in terminal line should look like "~ $", that means you are Termux app own folder.
+Default view in terminal line should look like "~ $", that means you are Termux own app folder.
 Now navigate using `cd .termux`, after that use `nano termux.properties` commands. With those you navigate to hidden folder ".termux" and you open terminal text editor.
 
 After opening "termux.properties" text file you should find line with the `# allow-external-apps = true` and remove "#". 
