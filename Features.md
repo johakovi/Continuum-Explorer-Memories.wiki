@@ -21,7 +21,7 @@ FTP server uses in default username "admin" and password "admin". Those can be c
 
 
 You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
-It then opens SAF view, where you navigate to you Google Drive or any other cloud service provider.
+It then opens SAF view, where you navigate to your Google Drive or any other cloud service provider.
 
 ***
 
