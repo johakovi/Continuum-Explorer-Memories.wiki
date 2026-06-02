@@ -71,7 +71,7 @@ Right now it's beta feature and list isn't complited at all...
 - Hill Climb Racing
 
 **Planned support:**
-
+- Zalith Launcher 2
 
 For sending save files or just manipulating them you can use Game Saves Manager FTP Server (whew... long name for that)
 Just long touch or right-click on "Game Saves" icon in library and start FTP server:
