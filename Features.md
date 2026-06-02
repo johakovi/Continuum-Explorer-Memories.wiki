@@ -17,7 +17,7 @@ It opens menu, where you can add storage or start FTP server:
 
 
 
-FTP server uses in default username "admin" and password "admin. Those can be changed in settings menu under "FTP Server Credentials"
+FTP server uses in default username "admin" and password "admin". Those can be changed in settings menu under "FTP Server Credentials"
 
 
 You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
