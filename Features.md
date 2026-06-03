@@ -75,6 +75,8 @@ Right now it's beta feature and list isn't complited at all...
 - Neverless to Everless (Selfies)
 - Bomb Squad
 - DuckStation
+- Winlator
+- Winlator Frost 
 
 Full list: [GameSavesManager.kt](https://github.com/johakovi/Continuum-Explorer-Memories/blob/master/app/src/main/java/com/troikoss/continuum_explorer/managers/GameSavesManager.kt)
 
