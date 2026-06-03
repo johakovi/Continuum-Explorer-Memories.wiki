@@ -32,7 +32,9 @@ Right now it's beta feature and list isn't complited at all...
 
 **Supported games:**
 - Art of Rally
+- Bomb Squad
 - Dadish3D
+- DuckStation
 - Easy Delivery Co.
 - Endling
 - Everlasting Summer
@@ -40,6 +42,7 @@ Right now it's beta feature and list isn't complited at all...
 - KOTOR
 - KOTOR II
 - Monument Valley 3 (EGS)
+- Neverless to Everless (Selfies)
 - Pocket City 2
 - SENTINEL519
 - Snufkin: Melody of Moominvalley
@@ -50,13 +53,15 @@ Right now it's beta feature and list isn't complited at all...
 - The Were Cleaner
 - Vector
 - Wreckfest
+- Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
+- Zalith Launcher 2
 
 **Emulators:**
-- PSP (PPSSPP) (`primary:PPSSPP` and `primary:Documents/Emulator` directory supported.)
+- PSP (PPSSPP) (`primary:PPSSPP` and `primary:Documents/Emulator` directories supported.)
 - PS2 (NetherSX2)
 - Dolphin Emulator
 - Vita3K 
-- MelonDS (`primary:Documents/Emulator/DS` and `primary:MelonDS` supported directories)
+- MelonDS (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
 
 **Unsupported games:**
 - Jet Car Stunt 2
@@ -69,14 +74,13 @@ Right now it's beta feature and list isn't complited at all...
 - Heroes and Castles 2
 - Shell Racing
 - Hill Climb Racing
+- Winlator
 
 **Planned support:**
-- Zalith Launcher 2
-- Neverless to Everless (Selfies)
-- Bomb Squad
-- DuckStation
-- Winlator
-- Winlator Cmod
+- Nothing yet
+
+
+
 
 Full list: [GameSavesManager.kt](https://github.com/johakovi/Continuum-Explorer-Memories/blob/master/app/src/main/java/com/troikoss/continuum_explorer/managers/GameSavesManager.kt)
 
