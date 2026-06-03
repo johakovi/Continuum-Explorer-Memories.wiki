@@ -76,7 +76,7 @@ Right now it's beta feature and list isn't complited at all...
 - Bomb Squad
 - DuckStation
 - Winlator
-- Winlator Frost 
+- Winlator Cmod
 
 Full list: [GameSavesManager.kt](https://github.com/johakovi/Continuum-Explorer-Memories/blob/master/app/src/main/java/com/troikoss/continuum_explorer/managers/GameSavesManager.kt)
 
