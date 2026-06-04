@@ -82,15 +82,15 @@ Right now it's beta feature and list isn't complited at all...
 - The Were Cleaner
 - Vector
 - Wreckfest
-- Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
 - Zalith Launcher 2
 
 **Emulators:**
 - PSP (PPSSPP) (`primary:PPSSPP` and `primary:Documents/Emulator` directories supported.)
 - PS2 (NetherSX2)
 - Dolphin Emulator
-- Vita3K 
-- MelonDS (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
+- PSVita (Vita3K)
+- Nintendo DS (MelonDS) (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
+- Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
 
 **Unsupported games:**
 - Jet Car Stunt 2
