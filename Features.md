@@ -1,3 +1,32 @@
+
+# Adding storage
+
+Adding storage to File Manager or Game Manager.
+To add storage follow from the screenshots below this text:
+
+
+
+ **For File Manager:**
+
+<img width="966" height="543" alt="Screenshot_20260604_133711_Continuum Explorer" src="https://github.com/user-attachments/assets/a30650c4-d59d-4337-829d-b728eb7548e4" />
+
+
+
+ **For Game Manager:**
+
+<img width="966" height="543" alt="Screenshot_20260604_133732_Continuum Explorer" src="https://github.com/user-attachments/assets/3949b218-cf8d-49b2-bdb1-552e9f718d91" />
+
+After pressing the button opens Android own File Manager aka SAF.
+From there you can choose directory that isnät otherwise available, like for the game storage or cloud service.
+You can find those in righ bar.
+
+<img width="966" height="543" alt="Screenshot_20260604_133801_Files" src="https://github.com/user-attachments/assets/997374e1-0422-4d7d-b475-e9f390ac517e" />
+
+<img width="966" height="543" alt="Screenshot_20260604_133826_Files" src="https://github.com/user-attachments/assets/b31f457e-2762-47ac-b2a0-ecb2535faee4" />
+
+***
+
+
 # Adding directory or cloud service and starting FTP server
 
 Press "three dot button" shown like in the picture:
@@ -25,7 +54,7 @@ It then opens SAF view, where you navigate to your Google Drive or any other clo
 
 ***
 
-## Game Saves Manager
+# Game Saves Manager
 
 You can use Game Saves Manager, well... Manage your save files for supported games!
 Right now it's beta feature and list isn't complited at all...
