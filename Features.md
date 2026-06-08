@@ -97,6 +97,7 @@ Right now it's beta feature and list isn't complited at all...
 - Dead Cells
 - Machinarium
 - Morphite
+- Northgard
 - Rush Rally 3
 - Crazy Taxi Classic
 - Plants vs Zombies FREE
@@ -106,7 +107,7 @@ Right now it's beta feature and list isn't complited at all...
 - Winlator
 
 **Planned support:**
-- Nothing yet
+- Wytchwood
 
 
 
