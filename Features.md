@@ -63,7 +63,6 @@ Right now it's beta feature and list isn't complited at all...
 - Art of Rally
 - Bomb Squad
 - Dadish3D
-- DuckStation
 - Easy Delivery Co.
 - Endling
 - Everlasting Summer
@@ -86,6 +85,7 @@ Right now it's beta feature and list isn't complited at all...
 
 **Emulators:**
 - PSP (PPSSPP) (`primary:PPSSPP` and `primary:Documents/Emulator` directories supported.)
+- PS1 (DuckStation)
 - PS2 (NetherSX2)
 - Dolphin Emulator
 - PSVita (Vita3K)
