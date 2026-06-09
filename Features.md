@@ -95,6 +95,7 @@ Right now it's beta feature and list isn't complited at all...
 **Unsupported games:**
 - Jet Car Stunt 2
 - Dead Cells
+- Limbo
 - Machinarium
 - Morphite
 - Northgard
