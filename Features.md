@@ -1,4 +1,12 @@
 
+# Custome Theme Pack
+
+After Memories M6 release you can make your own theme or use other user created themepack!
+
+Examples and instruction [here](https://github.com/johakovi/Continuum-Explorer-Memories/tree/master/Pack)
+
+***
+
 # Adding storage
 
 Adding storage to File Manager or Game Manager.
@@ -81,6 +89,7 @@ Right now it's beta feature and list isn't complited at all...
 - The Were Cleaner
 - Vector
 - Wreckfest
+- Wytchwood
 - Zalith Launcher 2
 
 **Emulators:**
@@ -108,7 +117,7 @@ Right now it's beta feature and list isn't complited at all...
 - Winlator
 
 **Planned support:**
-- Wytchwood
+- Nothing yet
 
 
 
