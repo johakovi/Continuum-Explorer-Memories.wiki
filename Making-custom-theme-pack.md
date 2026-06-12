@@ -9,7 +9,7 @@ Colouring UI:
     3.  "menuBackground":           //Context Menu (When you right click on a file or folder)
     4.  "fileViewBackground":       //Content View (Where the files and folders are)
     5.  "background":               //Background
-   (6.) "commandPanelBackground":   //Command Panel (Copy, paste, delete, ... etc below top bar))
+    6. "commandPanelBackground":    //Command Panel (Copy, paste, delete, ... etc below top bar)
     7.  "folderIcon":               //Folder Icon
     8.  "sidebarBackground":        //Sidebar Background
     9.  "topBarBackground":         //Top Bar (Search bar, nav buttons, search... etc)
@@ -18,8 +18,10 @@ Colouring UI:
     12. "tabBarBackground":         //Tab Bar (Where the tabs are)
     13. "sidebarIcons":             //Sidebar Icons (Not predefined icon colouring, but the icons that are in the sidebar)
     14. "primary":                  //Primary (The main colour of the theme, used for highlights, ... etc)
-    15. "statusBarColor":           //Status bar (Battery, time, ... etc)
+    15. "statusBarColor":           //Status bar (Battery, time, ... etc, I highly recommend to use same colour with statusbar, for getting around from bug)
     16. "navigationBarColor":       //Three button navigation bar or gesture navigation (Back, Home, Recent)
+
+
 
 Icons:
 
