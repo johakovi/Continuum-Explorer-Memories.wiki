@@ -7,21 +7,25 @@ To add storage follow from the screenshots below this text:
 
  **For File Manager:**
 
-<img width="966" height="543" alt="Screenshot_20260604_133711_Continuum Explorer" src="https://github.com/user-attachments/assets/a30650c4-d59d-4337-829d-b728eb7548e4" />
+<img width="600" height="543" alt="Screenshot_20260613_003426_Continuum Explorer" src="https://github.com/user-attachments/assets/5f7c3290-98c5-4f13-811d-bbb770fae785" />
+
 
 
 
  **For Game Manager:**
 
-<img width="966" height="543" alt="Screenshot_20260604_133732_Continuum Explorer" src="https://github.com/user-attachments/assets/3949b218-cf8d-49b2-bdb1-552e9f718d91" />
+<img width="600" height="543" alt="Screenshot_20260613_003436_Continuum Explorer" src="https://github.com/user-attachments/assets/8737fec1-29de-49f4-8799-307f7d157e98" />
+
 
 After pressing the button opens Android own File Manager aka SAF.
 From there you can choose directory that isn't otherwise available, like for the game storage or cloud service.
 You can find those in righ bar.
 
-<img width="966" height="543" alt="Screenshot_20260604_133801_Files" src="https://github.com/user-attachments/assets/997374e1-0422-4d7d-b475-e9f390ac517e" />
+<img width="600" height="543" alt="Screenshot_20260613_003452_Files" src="https://github.com/user-attachments/assets/59497bff-f20d-4f4e-bc77-bd8fe3d8f6fc" />
 
-<img width="966" height="543" alt="Screenshot_20260604_133826_Files" src="https://github.com/user-attachments/assets/b31f457e-2762-47ac-b2a0-ecb2535faee4" />
+
+<img width="600" height="543" alt="Screenshot_20260613_003455_Files" src="https://github.com/user-attachments/assets/d4d0df04-dc87-4fb9-8f46-ec81a04ccbfc" />
+
 
 ***
 
