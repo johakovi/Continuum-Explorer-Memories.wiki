@@ -1,12 +1,3 @@
-
-# Custome Theme Pack
-
-After Memories M6 release you can make your own theme or use other user created themepack!
-
-Examples and instruction [here](https://github.com/johakovi/Continuum-Explorer-Memories/tree/master/Pack)
-
-***
-
 # Adding storage
 
 Adding storage to File Manager or Game Manager.
@@ -25,7 +16,7 @@ To add storage follow from the screenshots below this text:
 <img width="966" height="543" alt="Screenshot_20260604_133732_Continuum Explorer" src="https://github.com/user-attachments/assets/3949b218-cf8d-49b2-bdb1-552e9f718d91" />
 
 After pressing the button opens Android own File Manager aka SAF.
-From there you can choose directory that isnät otherwise available, like for the game storage or cloud service.
+From there you can choose directory that isn't otherwise available, like for the game storage or cloud service.
 You can find those in righ bar.
 
 <img width="966" height="543" alt="Screenshot_20260604_133801_Files" src="https://github.com/user-attachments/assets/997374e1-0422-4d7d-b475-e9f390ac517e" />
