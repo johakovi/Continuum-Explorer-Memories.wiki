@@ -49,9 +49,7 @@ It opens menu, where you can add storage or start FTP server:
 
 
 
-FTP server uses in default username "admin" and password "admin". Those can be changed in settings menu under "FTP Server Credentials"
-
-
+FTP server uses in default username "admin" and password "admin". Those can be changed in settings menu under "FTP Server Credentials"\
 You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
 It then opens SAF view, where you navigate to your Google Drive or any other cloud service provider.
 
@@ -95,6 +93,14 @@ Right now it's beta feature and list isn't complited at all...
 - PSVita (Vita3K)
 - Nintendo DS (MelonDS) (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
 - Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
+
+
+
+If you want to add container partition to list, then Winlator uses this address:`Winlator:files/imagefs/home`.\
+Inside that directory, there is `xuser` or `xuser-xxx` directories that are containers.\
+For getting inside partition you need to continue `xuser/.wine/drive_c` directory.
+
+
 
 **Unsupported games:**
 - Jet Car Stunt 2
