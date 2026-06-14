@@ -4,6 +4,8 @@ Demo pack and other components you can find [here](https://github.com/johakovi/C
 
 <img width="600" height="543" alt="Screenshot_20260613_001043_Continuum Explorer" src="https://github.com/user-attachments/assets/3984d43a-360b-4517-ad17-5b90e35c4657" />
 
+Sadly there is bug with "statusBarColor" that doesn't stay always preferred colour and that's why **I highly recommend to use same colour with TabBarBackground, for getting around from that bug**
+
 Colouring UI:
 
     1.  "tabActiveBackground":      //Tab Active Background (The background of the active tab)
@@ -11,15 +13,15 @@ Colouring UI:
     3.  "menuBackground":           //Context Menu (When you right click on a file or folder)
     4.  "fileViewBackground":       //Content View (Where the files and folders are)
     5.  "background":               //Background
-    6. "commandPanelBackground":    //Command Panel (Copy, paste, delete, ... etc below top bar)
+    6.  "commandPanelBackground":    //Command Panel (Copy, paste, delete, ... etc below top bar)
     7.  "folderIcon":               //Folder Icon
     8.  "sidebarBackground":        //Sidebar Background
     9.  "topBarBackground":         //Top Bar (Search bar, nav buttons, search... etc)
     10. "navButtonBackground":      //Nav Buttons background (Back, Forward, Up, Refresh)
-    11. "tabBarBackground":         //Tab Bar (Where the tabs are, **I highly recommend to use same colour with statusbar, for getting around from the bug**)
+    11. "tabBarBackground":         //Tab Bar (Where the tabs are, I highly recommend to use same colour with statusbar, for getting around from the bug)
     12. "sidebarIcons":             //Sidebar Icons (Not predefined icon colouring, but the icons that are in the sidebar)
     13. "primary":                  //Primary (The main colour of the theme, used for highlights, ... etc)
-    14. "statusBarColor":           //Status bar (Battery, time, ... etc, **I highly recommend to use same colour with TabBarBackground, for getting around from the bug**)
+    14. "statusBarColor":           //Status bar (Battery, time, ... etc, I highly recommend to use same colour with TabBarBackground, for getting around from the bug)
     15. "navigationBarColor":       //Three button navigation bar or gesture navigation (Back, Home, Recent)
     16. "searchBoxBackground":      //Search box background (The background of the search box when you click on the search icon in the top bar)
 
