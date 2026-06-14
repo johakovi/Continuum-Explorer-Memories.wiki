@@ -4,4 +4,4 @@
 
 - For opening compressed files in the network storage doesn't work, recomended open them in internal storage
 
-- Creating .txt file isn't possible to do in restricted directory, e.g. android/data. For getting around that, make new .txt file inside internal memory and then move to restricted folder
+- Creating .txt file isn't possible to do in restricted directory, e.g. android/data. For getting around that, make new .txt file inside internal memory and then move it to restricted folder
