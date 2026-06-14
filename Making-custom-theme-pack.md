@@ -15,13 +15,14 @@ Colouring UI:
     7.  "folderIcon":               //Folder Icon
     8.  "sidebarBackground":        //Sidebar Background
     9.  "topBarBackground":         //Top Bar (Search bar, nav buttons, search... etc)
-    10. "searchBoxBackground":      //Search box background (The background of the search box when you click on the search icon in the top bar)
-    11. "navButtonBackground":      //Nav Buttons background (Back, Forward, Up)
-    12. "tabBarBackground":         //Tab Bar (Where the tabs are)
-    13. "sidebarIcons":             //Sidebar Icons (Not predefined icon colouring, but the icons that are in the sidebar)
-    14. "primary":                  //Primary (The main colour of the theme, used for highlights, ... etc)
-    15. "statusBarColor":           //Status bar (Battery, time, ... etc, I highly recommend to use same colour with statusbar, for getting around from bug)
-    16. "navigationBarColor":       //Three button navigation bar or gesture navigation (Back, Home, Recent)
+    10. "navButtonBackground":      //Nav Buttons background (Back, Forward, Up, Refresh)
+    11. "tabBarBackground":         //Tab Bar (Where the tabs are, I highly recommend to use same colour with statusbar, for getting around from the bug))
+    12. "sidebarIcons":             //Sidebar Icons (Not predefined icon colouring, but the icons that are in the sidebar)
+    13. "primary":                  //Primary (The main colour of the theme, used for highlights, ... etc)
+    14. "statusBarColor":           //Status bar (Battery, time, ... etc, I highly recommend to use same colour with TabBarBackground, for getting around from the bug)
+    15. "navigationBarColor":       //Three button navigation bar or gesture navigation (Back, Home, Recent)
+    16. "searchBoxBackground":      //Search box background (The background of the search box when you click on the search icon in the top bar)
+
 
 
 
