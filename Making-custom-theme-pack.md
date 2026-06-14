@@ -1,5 +1,7 @@
 # Customizing colour pallette
 
+Demo pack and other components you can find [here](https://github.com/johakovi/Continuum-Explorer-Memories/tree/master/Pack)
+
 <img width="600" height="543" alt="Screenshot_20260613_001043_Continuum Explorer" src="https://github.com/user-attachments/assets/3984d43a-360b-4517-ad17-5b90e35c4657" />
 
 Colouring UI:
