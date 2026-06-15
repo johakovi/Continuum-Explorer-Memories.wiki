@@ -119,6 +119,7 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 
 **Planned support:**
 - The Wreck
+- Suyu
 
 
 
