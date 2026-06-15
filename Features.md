@@ -118,7 +118,7 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 - Winlator
 
 **Planned support:**
-- Nothing yet
+- The Wreck
 
 
 
