@@ -81,6 +81,7 @@ Right now it's beta feature and list isn't complited at all...
 - The Sun Origin
 - The Were Cleaner
 - Vector
+- The Wreck
 - Wreckfest
 - Wytchwood
 - Zalith Launcher 2
@@ -91,6 +92,7 @@ Right now it's beta feature and list isn't complited at all...
 - PS2 (NetherSX2)
 - Dolphin Emulator
 - PSVita (Vita3K)
+- Suyu
 - Nintendo DS (MelonDS) (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
 - Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
 
@@ -103,23 +105,24 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 
 
 **Unsupported games:**
-- Jet Car Stunt 2
+- Crazy Taxi Classic
 - Dead Cells
+- Heroes and Castles 2
+- Hill Climb Racing
+- Jet Car Stunt 2
 - Limbo
 - Machinarium
 - Morphite
 - Northgard
-- Rush Rally 3
-- Crazy Taxi Classic
 - Plants vs Zombies FREE
-- Heroes and Castles 2
+- Rush Rally 3
 - Shell Racing
-- Hill Climb Racing
 - Winlator
 
 **Planned support:**
-- The Wreck
-- Suyu
+- nothing yet
+
+
 
 
 
