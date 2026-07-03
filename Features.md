@@ -90,8 +90,8 @@ Right now it's beta feature and list isn't complited at all...
 - PSP (PPSSPP) (`primary:PPSSPP` and `primary:Documents/Emulator` directories supported.)
 - PS1 (DuckStation)
 - PS2 (NetherSX2)
-- Dolphin Emulator
 - PSVita (Vita3K)
+- Dolphin Emulator
 - Suyu
 - Nintendo DS (MelonDS) (`primary:Documents/Emulator/DS` and `primary:MelonDS` directories supported.)
 - Winlator Cmod (You need to add it from the "`+ Add Storage`" button from "three dot menu" or from "Game Manager" and add storage from SAF menu)
@@ -107,6 +107,7 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 **Unsupported games:**
 - Crazy Taxi Classic
 - Dead Cells
+- Evoland 2 (EGS)
 - Heroes and Castles 2
 - Hill Climb Racing
 - Jet Car Stunt 2
@@ -114,13 +115,17 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 - Machinarium
 - Morphite
 - Northgard
+- Pako 2
+- Payback 2
 - Plants vs Zombies FREE
+- Riptide GP2
+- Stellar Wanderer
 - Rush Rally 3
 - Shell Racing
 - Winlator
 
 **Planned support:**
-- nothing yet
+- Mindustry
 
 
 
