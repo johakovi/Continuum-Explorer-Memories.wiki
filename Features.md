@@ -70,6 +70,7 @@ Right now it's beta feature and list isn't complited at all...
 - Grand Theft Auto: San Andreas
 - KOTOR
 - KOTOR II
+- Mindustry
 - Monument Valley 3 (EGS)
 - Neverless to Everless (Selfies)
 - Pocket City 2
@@ -125,7 +126,7 @@ For getting inside partition you need to continue `xuser/.wine/drive_c` director
 - Winlator
 
 **Planned support:**
-- Mindustry
+- nthing yet
 
 
 
