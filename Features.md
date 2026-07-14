@@ -50,8 +50,10 @@ It opens menu, where you can add storage or start FTP server:
 
 
 FTP server uses in default username "admin" and password "admin". Those can be changed in settings menu under "FTP Server Credentials"\
-You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, like Google Drive you need to add "Add storage" button.
+You can add FTP, SFTP, WebDav and SMB network storages, but for using cloud service, you need to add "Add storage" button.
 It then opens SAF view, where you navigate to your Google Drive or any other cloud service provider.
+
+**Google Drive doesn't support anymore SAF storage adding, for adding in another way, use round sync from f-droid meanwhile**
 
 ***
 
